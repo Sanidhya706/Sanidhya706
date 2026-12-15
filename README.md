@@ -23,6 +23,29 @@
 
 <!-- ═══════════════ ABOUT ME ═══════════════ -->
 
+<!-- ═══════════════ PROFILE INTRO ═══════════════ -->
+
+<div align="center">
+
+<h1>👋 Hi, I'm Sanidhya Patidar</h1>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=AI%2FML+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+Data+Into+Intelligence;Building+Real-World+AI+Solutions"
+  alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
+</p>
+
+</div>
+
+---
+
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
+
 ## 🚀 About Me
 
 > **Passionate about transforming data into meaningful insights and building intelligent solutions that solve real-world problems.**
@@ -36,6 +59,14 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 - 🎯 **My Vision:** Bridging the gap between data, intelligence, and real-world impact.
 
 <div align="center">
+
+### 💡 Think. Build. Learn. Innovate.
+
+*Turning curiosity into code and data into intelligent solutions.*
+
+</div>
+
+---
 
 ### 💡 Think. Build. Learn. Innovate.
 
