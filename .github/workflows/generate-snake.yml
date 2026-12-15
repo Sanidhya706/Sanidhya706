@@ -2,11 +2,9 @@
 name: Generate Contribution Snake
 
 on:
-  workflow_dispatch:
-
   schedule:
     - cron: "0 0 * * *"
-
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -17,19 +15,19 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate snake animation
-        uses: Platane/snk/svg-only@v3
+      - name: Generate contribution snake GIF
+        uses: Platane/snk@v3
         with:
           github_user_name: Sanidhya706
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.gif
 
-      - name: Publish generated files
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Publish animation
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
