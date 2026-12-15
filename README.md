@@ -1,19 +1,8 @@
-<!-- ═══════════════ PROFILE INTRO ═══════════════ -->
-
 <div align="center">
 
-<h1>👋 Hi, I'm Sanidhya Patidar</h1>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=AI%2FML+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+Data+Into+Intelligence;Building+Real-World+AI+Solutions"
-  alt="Typing SVG" />
+<a href="https://github.com/Sanidhya706">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1F33,50:075985,100:0F766E&height=130&section=header&text=SANIDHYA%20PATIDAR&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="Sanidhya Patidar" />
 </a>
-
-<p>
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
-</p>
 
 </div>
 
