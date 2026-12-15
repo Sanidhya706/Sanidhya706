@@ -1,17 +1,23 @@
+<!-- ═══════════════ ANIMATED NAME BANNER ═══════════════ -->
+
 <div align="center">
 
-<a href="https://github.com/Sanidhya706">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1F33,50:075985,100:0F766E&height=130&section=header&text=SANIDHYA%20PATIDAR&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="Sanidhya Patidar" />
+<img
+  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B132B,50:164E63,100:0F766E&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=F0FDFA&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling&amp;stroke=5EEAD4&amp;strokeWidth=1"
+  width="100%"
+  alt="Sanidhya Patidar"
+ />
+
+<br/>
+
+<!-- ═══════════════ CENTERED TYPING ANIMATION ═══════════════ -->
+
+<a href="https://git.io/typing-svg">
+  <img
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
+    alt="Machine Learning | Deep Learning | NLP | Explainable AI | Data Analytics"
+  />
 </a>
-
-</div>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;NLP+%7C+Explainable+AI;Generative+AI+%7C+Agentic+AI;Turning+Data+Into+Intelligence)](https://git.io/typing-svg)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sanidhya706-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanidhya-patidar)
-![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-6C63FF?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Learning-Always-2EA44F?style=for-the-badge)
 
 ---
 
