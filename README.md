@@ -181,11 +181,7 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 
 **Tech Stack:** `Python` `SQL` `Pandas` `SQLite` `Power BI` `Excel`
 
-\<p>
-&#x20; \<a href="[https://github.com/Sanidhya706/vendor-performance-analysis](https://github.com/Sanidhya706/vendor-performance-analysis)">
-&#x20;   \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github)" alt="View Vendor Performance repository"/>
-&#x20; \</a>
-\</p>
+\<p>   \<a href="[https://github.com/Sanidhya706/vendor-performance-analysis](https://github.com/Sanidhya706/vendor-performance-analysis)">     \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github)" alt="View Vendor Performance repository"/>   \</a> \</p>
 
 ### 9. 🎓 360° Education Business Analytics Platform
 
@@ -195,7 +191,11 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 
 **Tech Stack:** `Python` `SQL` `Data Analytics` `Power BI`
 
-\<p>   \<a href="[https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform](https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform)">     \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github)" alt="View Education Analytics repository"/>   \</a> \</p>
+\<p>
+&#x20; \<a href="[https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform](https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform)">
+&#x20;   \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github)" alt="View Education Analytics repository"/>
+&#x20; \</a>
+\</p>
 
 ### 10. 🛍️ Black Friday Sales Analysis
 
@@ -211,28 +211,15 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 
 ## 📈 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sanidhya706&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sanidhya706\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages"/>
-\</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sanidhya706&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sanidhya706\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Sanidhya706&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sanidhya706\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Sanidhya706&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sanidhya706\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
 
 ---
 
-
 ## 🐍 Contribution Activity
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake.gif"
-    alt="GitHub Contribution Snake Animation"
-    width="100%"
-  />
-</p>
-
+\<p align="center">   \<picture>     \<source       media="(prefers-color-scheme: dark)"       srcset="[https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake-dark.svg)"     />     \<source       media="(prefers-color-scheme: light)"       srcset="[https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake.svg)"     />     \<img       alt="GitHub Contribution Snake Animation"       src="[https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Sanidhya706/Sanidhya706/output/github-contribution-grid-snake.svg)"       width="100%"     />   \</picture> \</p>
 
 ---
 
