@@ -44,7 +44,7 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 - ⚡ **Exploring Next:** Generative AI, LLMs, RAG, Agentic AI, and backend development with FastAPI.
 - 🎯 **My Vision:** Bridging the gap between data, intelligence, and real-world impact.
 
-<div align="center">
+<div>
 
 ### 💡 Think. Build. Learn. Innovate.
 
