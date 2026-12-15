@@ -1,311 +1,232 @@
 # 👋 Hi, I'm Sanidhya Patidar
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;Data+Analytics+%7C+NLP;Building+Intelligent+Real-World+Solutions" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Aspiring+AI%2FML+Engineer;Data+Science+%7C+Machine+Learning;Deep+Learning+%7C+Natural+Language+Processing;Data+Analytics+%7C+Business+Intelligence;Building+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Aspiring+AI%2FML+Engineer;Data+Science+%7C+Machine+Learning;Deep+Learning+%7C+Natural+Language+Processing;Data+Analytics+%7C+Business+Intelligence;Building+Intelligent+Solutions)" /> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Enthusiast-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data%20Analytics-Enthusiast-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Always-Learning-success?style=for-the-badge"/>
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/AI%20%26%20ML-Engineer%20in%20Progress-blue?style=for-the-badge](https://img.shields.io/badge/AI%20%26%20ML-Engineer%20in%20Progress-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Data%20Science-Enthusiast-purple?style=for-the-badge](https://img.shields.io/badge/Data%20Science-Enthusiast-purple?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Always-Learning-success?style=for-the-badge](https://img.shields.io/badge/Always-Learning-success?style=for-the-badge)"/> \</p>
 
----
+## 🧑‍💻 About Me
 
-## 🚀 About Me
+I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning. I'm passionate about using data science and AI to solve real-world problems.
 
-I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent solutions and solving real-world problems through data.
-
-- 🤖 Interested in Machine Learning, Deep Learning, NLP, and Generative AI.
-- 📊 Experienced in Data Analytics, SQL, and Business Intelligence.
-- 🧠 Enjoy developing predictive models and intelligent applications.
-- ⚡ Exploring LLMs, RAG, Agentic AI, and backend development.
-- 🎯 My goal is to build practical AI solutions that create real-world impact.
-
----
-
-## 🧭 Explore My Profile
-
-<p align="center">
-  <a href="#-technical-skills">Skills</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-github-statistics">GitHub Stats</a> •
-  <a href="#-connect-with-me">Contact</a>
-</p>
-
----
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
+- 🏫 **College:** Lakshmi Narain College of Technology, Bhopal
+- 🤖 Interested in Machine Learning, Deep Learning, and Natural Language Processing.
+- 📊 Experienced in Data Analytics and Business Intelligence.
+- 🧠 Interested in predictive modeling and Explainable AI.
+- ⚡ Currently exploring Generative AI, LLMs, RAG, and Agentic AI.
+- 🚀 Enjoy building practical projects and continuously improving my technical skills.
 
 ## 🛠️ Technical Skills
 
-### 👨‍💻 Programming & Data Analysis
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
+### 💻 Programming
 
-### 🤖 Machine Learning & Deep Learning
-<p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" /> \</p>
 
-### 🧠 NLP & Generative AI
-<p>
-  <img src="https://img.shields.io/badge/NLP-5A45FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge"/>
-</p>
+### 📊 Data Science & Data Analysis
 
-### 📊 Data Visualization & BI
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Statistics and Data Visualization
+- NumPy and Pandas
 
-### ⚙️ Backend, Databases & Tools
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
+### 🤖 Machine Learning
 
----
+- Supervised and Unsupervised Learning
+- Regression and Classification
+- Clustering
+- Ensemble Learning
+- Model Evaluation and Hyperparameter Tuning
+- Scikit-learn
 
-# 🌟 Featured Projects
+### 🧠 Deep Learning
 
-My projects are arranged from more technically advanced AI/ML solutions to analytics and foundational projects.
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- LSTM and GRU
+- Transformers
+- TensorFlow and PyTorch
 
-## 🔴 Advanced AI & Machine Learning Projects
+### 💬 Natural Language Processing
 
-### 1. 🧾 Invoice Intelligence
-**Machine Learning | Invoice Analysis | Predictive Modeling**
+- Text Preprocessing
+- Word Embeddings and Word2Vec
+- BERT
+- Transformer Architectures
 
-An invoice intelligence solution combining predictive modeling and invoice-related analysis.
+### ✨ Generative AI (Currently Exploring)
 
-**Key Highlights**
-- Freight cost prediction using regression.
-- Manual approval classification.
-- Data preprocessing, feature engineering, and model evaluation.
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and Vector Databases
+- LangChain and LangGraph
+- Agentic AI
 
-`Python` `Pandas` `NumPy` `SQL` `Scikit-learn` `Streamlit`
+### 📈 Data Visualization & Business Intelligence
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/invoice_intelligence)
+\<p>   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/> \</p>
+
+### 🗄️ Databases
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" /> \</p>
+
+### ⚙️ Backend & Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,git,github,vscode](https://skillicons.dev/icons?i=fastapi,git,github,vscode)" />   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)"/> \</p>
 
 ---
 
-### 2. 💳 CreditSense – Credit Risk Prediction
-**Machine Learning | Explainable AI | Risk Assessment**
+# 🚀 My Projects
 
-A machine learning solution designed to assess credit risk and understand prediction outcomes.
+A collection of projects across Machine Learning, Deep Learning, NLP, Data Science, and Business Intelligence.
 
-**Key Highlights**
-- Credit risk prediction using machine learning.
-- Probability calibration and threshold optimization.
-- SHAP-based model explainability.
+### 1. 💳 CreditSense – Explainable Credit Risk Assessment
 
-`Python` `Machine Learning` `XGBoost` `SHAP` `Explainable AI`
+**Focus:** Machine Learning | Credit Risk | Explainable AI
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/CreditSense)
+- Developed a machine learning solution for credit risk assessment.
+- Worked on probability calibration and threshold optimization.
+- Applied SHAP to explain model predictions and understand feature contributions.
 
----
+**Technologies:** Python, Machine Learning, Scikit-learn, SHAP, Explainable AI
 
-### 3. 🏦 XAI Financial Fraud Detection – ML & DNN
-**Machine Learning | Deep Learning | Explainable AI**
+[📂 View Repository](https://github.com/Sanidhya706/CreditSense-Explainable-Credit-Risk-Assessment-System)
 
-A fraud detection project exploring machine learning and deep neural network approaches.
+### 2. 🏦 XAI Financial Fraud Detection – ML & DNN
 
-**Key Highlights**
-- Financial fraud classification.
-- Machine learning and deep learning model exploration.
-- Model evaluation and explainability.
+**Focus:** Machine Learning | Deep Learning | Explainable AI
 
-`Python` `Machine Learning` `Deep Learning` `DNN` `XAI`
+- Explored machine learning and deep learning approaches for financial fraud detection.
+- Worked on fraud classification and model evaluation.
+- Focused on understanding model predictions through explainability techniques.
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/XAI-Financial-Fraud-Detection-ML-DNN)
+**Technologies:** Python, Machine Learning, Deep Learning, DNN, Explainable AI
 
----
+### 3. 🧠 Emotion Analysis – Deep Learning & NLP
 
-### 4. 🧠 EmotiSense AI – Emotion Analysis
-**Natural Language Processing | Deep Learning**
+**Focus:** Natural Language Processing | Deep Learning
 
-An NLP and deep learning project focused on recognizing emotions from textual data.
+- Developed an emotion analysis project using NLP and deep learning techniques.
+- Worked on text preprocessing and emotion classification.
+- Explored neural network approaches for identifying emotional patterns in text.
 
-**Key Highlights**
-- Text preprocessing and emotion classification.
-- Sequence modeling with recurrent neural networks.
-- Exploration of LSTM, GRU, and BiGRU architectures.
+**Technologies:** Python, NLP, Deep Learning, Neural Networks
 
-`Python` `NLP` `TensorFlow` `RNN` `LSTM` `GRU` `BiGRU`
+### 4. 🌱 Plant Disease Detection
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/EmotiSense-AI)
+**Focus:** Deep Learning | Computer Vision | Image Classification
 
----
+- Worked on image classification for plant disease identification.
+- Applied image preprocessing and CNN-based learning techniques.
+- Explored deep learning for visual pattern recognition.
 
-### 5. 🌱 Plant Disease Prediction
-**Deep Learning | Computer Vision | CNN**
+**Technologies:** Python, CNN, Deep Learning, TensorFlow
 
-An image classification project using convolutional neural networks to identify plant diseases.
+### 5. 🧾 Invoice Intelligence
 
-**Key Highlights**
-- Image preprocessing and classification.
-- CNN-based feature extraction.
-- Deep learning model development.
+**Focus:** Machine Learning | Invoice Analysis | Predictive Modeling
 
-`Python` `TensorFlow` `CNN` `Deep Learning` `Computer Vision`
+- Built an invoice intelligence solution for invoice-related analysis.
+- Implemented freight cost prediction using regression.
+- Developed a classification model for manual approval decisions.
+- Applied preprocessing, feature engineering, training, and model evaluation.
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/plant-disase-prediction-deep-leanring-project)
+**Technologies:** Python, Pandas, NumPy, SQL, Scikit-learn, Streamlit
 
----
+[📂 View Repository](https://github.com/Sanidhya706/invoice_intelligence)
 
-### 6. 📈 NIFTY 50 Stock Price Prediction
-**Machine Learning | Regression | Financial Data**
+### 6. 🚚 Supply Chain Intelligence – End-to-End Analytics & Late Delivery Prediction
 
-A predictive modeling project using historical NIFTY 50 data and multiple regression algorithms.
+**Focus:** Data Science | Supply Chain Analytics | Predictive Modeling
 
-**Key Highlights**
-- Linear Regression, Ridge, and Lasso.
-- Random Forest and tree-based models.
-- Model comparison and performance evaluation.
+- Developed an end-to-end supply chain analytics solution.
+- Analyzed operational and delivery performance.
+- Explored late delivery prediction and business performance insights.
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `Regression`
+**Technologies:** Python, SQL, Pandas, Machine Learning, Power BI
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/Stock_Price_Prediction_NIfty_50)
+[📂 View Repository](https://github.com/Sanidhya706/Supply-Chain-Intelligence-End-to-End-Analytics-Late-Delivery-Prediction)
 
----
+### 7. 📈 NIFTY 50 Stock Price Prediction
 
-## 🟡 End-to-End Analytics & Business Intelligence Projects
+**Focus:** Machine Learning | Regression | Financial Data
 
-### 7. 🚚 Supply Chain Intelligence – End-to-End Analytics & Late Delivery Prediction
-**Supply Chain Analytics | Predictive Modeling | BI**
+- Built stock price prediction models using historical NIFTY 50 data.
+- Experimented with Linear Regression, Ridge, Lasso, Random Forest, and other tree-based algorithms.
+- Compared model performance using evaluation metrics.
 
-An end-to-end analytics project focused on supply chain operations and delivery performance.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Regression
 
-**Key Highlights**
-- Analysis of orders, inventory, suppliers, and logistics.
-- Late delivery prediction.
-- Operational insights through analytics and dashboards.
+### 8. 🏡 UrbanNest Realty – Real Estate 360° Business Analytics
 
-`Python` `SQL` `Power BI` `Excel` `Machine Learning`
+**Focus:** Business Intelligence | Data Analytics | Power BI
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/Supply-Chain-Inteligece-End-to-End-Analytics-Late-Delivery-Prediction)
+- Developed an interactive 8-page real estate analytics dashboard.
+- Created 50+ KPIs across properties, sales, leads, agents, marketing, finance, and locations.
+- Used Power Query, data modeling, advanced DAX, and time intelligence.
+- Built interactive reports with drill-through and visual analytics.
 
----
+**Technologies:** Power BI, DAX, Power Query, Data Modeling
 
-### 8. 🏡 UrbanNest Realty – Real Estate 360° Analytics
-**Business Intelligence | Power BI | Data Visualization**
-
-An interactive real estate analytics solution with 8 dashboard pages and 50+ KPIs.
-
-**Key Highlights**
-- Executive, property, sales, leads, agents, marketing, finance, and location analytics.
-- Advanced DAX and Power Query transformations.
-- Interactive dashboards, drill-through, and time intelligence.
-
-`Power BI` `DAX` `Power Query` `Data Modeling`
-
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/Urban-Nest-360Real-Estate-Solution)
-
----
+[📂 View Repository](https://github.com/Sanidhya706/Urban-Nest-360-Real-Estate-Solution)
 
 ### 9. 📦 Vendor Performance Analysis
-**Data Analytics | SQL | Business Intelligence**
 
-An analytical solution for understanding vendor performance and procurement efficiency.
+**Focus:** Data Analytics | SQL | Business Intelligence
 
-**Key Highlights**
-- Vendor profitability and purchasing analysis.
-- Inventory and performance evaluation.
-- SQL analysis and interactive dashboard reporting.
+- Analyzed vendor profitability, purchasing efficiency, and inventory performance.
+- Performed SQL-based analysis and data processing.
+- Developed dashboards to monitor vendor performance and business KPIs.
 
-`Python` `SQL` `Pandas` `SQLite` `Power BI` `Excel`
+**Technologies:** Python, SQL, Pandas, SQLite, Power BI, Excel
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/vendor-performance-analysis)
-
----
+[📂 View Repository](https://github.com/Sanidhya706/vendor-performance-analysis)
 
 ### 10. 🎓 360° Education Business Analytics Platform
-**Business Analytics | Data Visualization**
 
-An education business analytics project focused on analyzing performance and business metrics.
+**Focus:** Business Analytics | Data Visualization
 
-**Key Highlights**
-- Education business data analysis.
-- Performance metrics and KPI exploration.
-- Business insights through analytics and visualization.
+- Analyzed education business data and performance indicators.
+- Explored important business metrics and trends.
+- Developed insights to support data-driven decision-making.
 
-`Python` `SQL` `Data Analytics` `Power BI`
+**Technologies:** Python, SQL, Data Analytics, Power BI
 
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/360-Education-Business-Analytics-Platform)
+[📂 View Repository](https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform)
+
+### 11. 🛍️ Black Friday Sales Analysis
+
+**Focus:** Data Analysis | Exploratory Data Analysis | Customer Insights
+
+- Performed exploratory data analysis on retail transaction data.
+- Analyzed customer purchasing behavior and sales patterns.
+- Identified trends across customer demographics and product categories.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
 ---
 
-### 11. 🛍️ Black Friday Sales Analysis
-**Exploratory Data Analysis | Customer Analytics**
+## 💻 Technologies & Tools
 
-An exploratory data analysis project focused on customer purchasing patterns and retail sales behavior.
-
-**Key Highlights**
-- Customer purchase behavior analysis.
-- Product and demographic insights.
-- Sales trends and data visualization.
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
-
-[📂 View Repository](https://github.com/YOUR-GITHUB-USERNAME/Black_Friday_Sale_Analysis)
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,mysql,sqlite,tensorflow,pytorch,sklearn,fastapi,git,github,vscode,jupyter](https://skillicons.dev/icons?i=python,mysql,sqlite,tensorflow,pytorch,sklearn,fastapi,git,github,vscode,jupyter)" /> \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Sanidhya706&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sanidhya706\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanidhya706\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-GITHUB-USERNAME&theme=tokyo-night&hide_border=true" width="100%"/>
-</p>
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Sanidhya706&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sanidhya706\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/YOUR-GITHUB-USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="YOUR-LINKEDIN-URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/Sanidhya706](https://github.com/Sanidhya706)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="https://www.linkedin.com/in/sanidhya-patidar">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=for-the-badge&color=blue" alt="Profile views"/>
-</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Sanidhya706&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=Sanidhya706\&style=for-the-badge\&color=blue)" alt="Profile views" /> \</p>
 
-<h3 align="center">✨ Building Today. Innovating Tomorrow. ✨</h3>
+\<h3 align="center">✨ Learn • Build • Analyze • Innovate ✨\</h3>
 
-<p align="center">Thanks for visiting my profile! ⭐</p>
+\<p align="center">Thanks for visiting my GitHub profile! ⭐\</p>
