@@ -1,12 +1,13 @@
+
 <!-- ═══════════════ ANIMATED NAME BANNER ═══════════════ -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B132B,50:164E63,100:0F766E&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=F0FDFA&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling&amp;stroke=5EEAD4&amp;strokeWidth=1"
+  src="https://capsule-render.vercel.app/api?type=rect&amp;color=5EEAD4&amp;height=140&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=0B132B&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
   width="100%"
   alt="Sanidhya Patidar"
- />
+/>
 
 <br/>
 
@@ -19,20 +20,27 @@
   />
 </a>
 
+</div>
+
 ---
 
+<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
 
-<div>
-
-<p>
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&logo=python&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&amp;logo=python&amp;logoColor=white" />
   <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
   <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
 </p>
 
-</div>
+<!-- ═══════════════ ABOUT ME BANNER ═══════════════ -->
 
-## 🚀 About Me
+<p align="left">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B132B&amp;height=65&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=28&amp;fontColor=5EEAD4&amp;fontFamily=Montserrat&amp;fontAlign=5&amp;fontAlignY=55&amp;animation=fadeIn"
+    width="100%"
+    alt="About Me"
+  />
+</p>
 
 > **Passionate about transforming data into meaningful insights and building intelligent solutions that solve real-world problems.**
 
@@ -44,21 +52,10 @@ I'm a Computer Science and Engineering graduate specializing in **Artificial Int
 - ⚡ **Exploring Next:** Generative AI, LLMs, RAG, Agentic AI, and backend development with FastAPI.
 - 🎯 **My Vision:** Bridging the gap between data, intelligence, and real-world impact.
 
-<div>
-
 ### 💡 Think. Build. Learn. Innovate.
 
 *Turning curiosity into code and data into intelligent solutions.*
 
-</div>
-
----
-
-### 💡 Think. Build. Learn. Innovate.
-
-*Turning curiosity into code and data into intelligent solutions.*
-
-</div>
 
 ---
 
