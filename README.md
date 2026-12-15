@@ -3,7 +3,7 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=1F6FEB&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
+  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:14532D,50:166534,100:047857&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=ECFDF5&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
   width="100%"
   alt="Sanidhya Patidar"
 />
@@ -35,7 +35,7 @@
 
 <p align="left">
   <img
-    src="https://capsule-render.vercel.app/api?type=rounded&amp;color=1F6FEB&amp;height=75&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=23&amp;fontColor=FFFFFF&amp;fontFamily=Montserrat&amp;fontAlign=18&amp;fontAlignY=50&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:14532D,50:166534,100:047857&amp;height=75&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=23&amp;fontColor=ECFDF5&amp;fontFamily=Montserrat&amp;fontAlign=15&amp;fontAlignY=50&amp;animation=fadeIn"
     width="100%"
     alt="About Me"
   />
