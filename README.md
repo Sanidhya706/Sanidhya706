@@ -1,10 +1,9 @@
-
 <!-- ═══════════════ ANIMATED NAME BANNER ═══════════════ -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=rect&amp;color=5EEAD4&amp;height=140&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=0B132B&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
+  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=1F6FEB&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
   width="100%"
   alt="Sanidhya Patidar"
 />
@@ -24,9 +23,9 @@
 
 ---
 
-<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
+<!-- ═══════════════ CENTERED PROFILE BADGES ═══════════════ -->
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&amp;logo=python&amp;logoColor=white" />
   <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
   <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
@@ -36,7 +35,7 @@
 
 <p align="left">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B132B&amp;height=65&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=28&amp;fontColor=5EEAD4&amp;fontFamily=Montserrat&amp;fontAlign=5&amp;fontAlignY=55&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=rounded&amp;color=1F6FEB&amp;height=75&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=23&amp;fontColor=FFFFFF&amp;fontFamily=Montserrat&amp;fontAlign=18&amp;fontAlignY=50&amp;animation=fadeIn"
     width="100%"
     alt="About Me"
   />
