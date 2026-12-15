@@ -1,4 +1,21 @@
-# 👋 Hi, I'm Sanidhya Patidar
+<!-- ═══════════════ PROFILE INTRO ═══════════════ -->
+
+<div align="center">
+
+<h1>👋 Hi, I'm Sanidhya Patidar</h1>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=AI%2FML+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+Data+Into+Intelligence;Building+Real-World+AI+Solutions"
+  alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
+</p>
+
+</div>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;NLP+%7C+Explainable+AI;Generative+AI+%7C+Agentic+AI;Turning+Data+Into+Intelligence)](https://git.io/typing-svg)
 
@@ -9,17 +26,27 @@
 
 ---
 
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
+
 ## 🚀 About Me
 
-I'm a Computer Science and Engineering graduate specializing in **Artificial Intelligence and Machine Learning**, passionate about building practical solutions using data, machine learning, and deep learning.
+> **Passionate about transforming data into meaningful insights and building intelligent solutions that solve real-world problems.**
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
-- 🏫 **College:** Lakshmi Narain College of Technology, Bhopal
-- 🤖 Interested in Machine Learning, Deep Learning, NLP, and Explainable AI.
-- 🧠 Enjoy developing predictive models and understanding how models make decisions.
-- 📊 Experienced in Data Analytics, SQL, and Business Intelligence.
-- ✨ Currently exploring Generative AI, LLMs, RAG, and Agentic AI.
-- 🎯 Interested in solving real-world problems through practical AI applications.
+I'm a Computer Science and Engineering graduate specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in developing data-driven and intelligent applications.
+
+- 🧠 **AI & Machine Learning:** Exploring ML, Deep Learning, NLP, and predictive modeling.
+- 📊 **Data Analytics:** Working with Python, SQL, data visualization, and business intelligence to uncover actionable insights.
+- 🤖 **Intelligent Applications:** Interested in building practical AI solutions using machine learning and deep learning.
+- ⚡ **Exploring Next:** Generative AI, LLMs, RAG, Agentic AI, and backend development with FastAPI.
+- 🎯 **My Vision:** Bridging the gap between data, intelligence, and real-world impact.
+
+<div align="center">
+
+### 💡 Think. Build. Learn. Innovate.
+
+*Turning curiosity into code and data into intelligent solutions.*
+
+</div>
 
 ---
 
