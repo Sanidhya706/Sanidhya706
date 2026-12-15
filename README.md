@@ -1,45 +1,41 @@
-<!-- ═══════════════ ANIMATED NAME BANNER ═══════════════ -->
+<!-- ═══════════════ NAME BANNER ═══════════════ -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:14532D,50:166534,100:047857&amp;height=150&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=48&amp;fontColor=ECFDF5&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
+  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:064E3B,50:047857,100:10B981&amp;height=145&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=46&amp;fontColor=D1FAE5&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
   width="100%"
   alt="Sanidhya Patidar"
 />
 
 <br/>
 
-<!-- ═══════════════ CENTERED TYPING ANIMATION ═══════════════ -->
+<!-- ═══════════════ CENTERED SKILL ANIMATION ═══════════════ -->
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=6EE7B7&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
     alt="Machine Learning | Deep Learning | NLP | Explainable AI | Data Analytics"
   />
 </a>
 
 </div>
 
----
+<br/>
 
-<!-- ═══════════════ CENTERED PROFILE BADGES ═══════════════ -->
+<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&amp;logo=python&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-0A9396?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always-Learning-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-166534?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-047857?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always-Learning-065F46?style=flat-square" />
 </p>
 
-<!-- ═══════════════ ABOUT ME BANNER ═══════════════ -->
+---
 
-<p align="left">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:14532D,50:166534,100:047857&amp;height=75&amp;section=header&amp;text=ABOUT%20ME&amp;fontSize=23&amp;fontColor=ECFDF5&amp;fontFamily=Montserrat&amp;fontAlign=15&amp;fontAlignY=50&amp;animation=fadeIn"
-    width="100%"
-    alt="About Me"
-  />
-</p>
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
+
+## 🌿 About Me
 
 > **Passionate about transforming data into meaningful insights and building intelligent solutions that solve real-world problems.**
 
