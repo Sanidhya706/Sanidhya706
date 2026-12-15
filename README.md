@@ -21,18 +21,8 @@
 
 ---
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-<!-- ═══════════════ PROFILE INTRO ═══════════════ -->
-
-<div align="center">
-
-<h1>👋 Hi, I'm Sanidhya Patidar</h1>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=AI%2FML+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+Data+Into+Intelligence;Building+Real-World+AI+Solutions"
-  alt="Typing SVG" />
-</a>
+<div>
 
 <p>
   <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-blue?style=flat-square&logo=python&logoColor=white" />
@@ -41,10 +31,6 @@
 </p>
 
 </div>
-
----
-
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
 ## 🚀 About Me
 
