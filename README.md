@@ -61,7 +61,7 @@
 
 **Tech Stack:** `Python` `Scikit-learn` `Machine Learning` `SHAP` `Explainable AI`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/CreditSense-Explainable-Credit-Risk-Assessment-System)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/CreditSense-Explainable-Credit-Risk-Assessment-System)
 
 ### 2. 🏦 XAI Financial Fraud Detection – ML & DNN
 
@@ -73,7 +73,7 @@
 
 **Tech Stack:** `Python` `Machine Learning` `Deep Learning` `DNN` `XAI`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/XAI-Financial-Fraud-Detection-ML-DNN)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/XAI-Financial-Fraud-Detection-ML-DNN)
 
 ### 3. 🌱 Plant Disease Prediction – Deep Learning
 
@@ -85,7 +85,7 @@
 
 **Tech Stack:** `Python` `CNN` `Deep Learning` `TensorFlow`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/plant-disease-prediction-deep-leanring-project)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/plant-disease-prediction-deep-leanring-project)
 
 ### 4. 🧾 Invoice Intelligence
 
@@ -98,7 +98,7 @@
 
 **Tech Stack:** `Python` `Pandas` `NumPy` `SQL` `Scikit-learn` `Streamlit`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/invoice_intelligence)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/invoice_intelligence)
 
 ### 5. 🚚 Supply Chain Intelligence – End-to-End Analytics & Late Delivery Prediction
 
@@ -110,7 +110,7 @@
 
 **Tech Stack:** `Python` `SQL` `Pandas` `Machine Learning` `Power BI`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/Supply-Chain-Intelligence-End-to-End-Analytics-Late-Delivery-Prediction)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/Supply-Chain-Intelligence-End-to-End-Analytics-Late-Delivery-Prediction)
 
 ### 6. 📈 NIFTY 50 Stock Price Prediction
 
@@ -122,13 +122,27 @@
 
 **Tech Stack:** `Python` `Pandas` `NumPy` `Scikit-learn` `Regression`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/Stock_Price_Prediction_NIfty_50)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/Stock_Price_Prediction_NIfty_50)
+
+### 7. ❤️ Heart Stroke Prediction – End-to-End ML Application
+
+**Focus:** Machine Learning · Healthcare Analytics · Predictive Modeling
+
+- Developed an end-to-end machine learning pipeline to predict the likelihood of heart stroke/disease using patient health metrics.
+- Performed data cleaning, exploratory data analysis, categorical encoding, and feature scaling.
+- Trained and compared five classification models: Logistic Regression, K-Nearest Neighbors (KNN), Decision Tree, Support Vector Machine (SVM), and Naive Bayes.
+- Selected Logistic Regression as the best-performing model and deployed an interactive Streamlit application for predictions.
+
+**Tech Stack:** `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Joblib` `Streamlit`
+
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/Heart_Stroke_Prediction)
+[![Live Demo](<https://img.shields.io/badge/Live%20Demo-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white>)](https://heartstrokeprediction-gjrcrpjwxvp4e3satrtlnx.streamlit.app/)
 
 ---
 
 ## 📊 Data Analytics & Business Intelligence Projects
 
-### 7. 🏡 UrbanNest Realty – Real Estate 360° Business Analytics
+### 8. 🏡 UrbanNest Realty – Real Estate 360° Business Analytics
 
 - Developed an interactive 8-page real estate analytics dashboard.
 - Created 50+ KPIs across properties, sales, leads, agents, marketing, finance, and locations.
@@ -137,9 +151,9 @@
 
 **Tech Stack:** `Power BI` `DAX` `Power Query` `Data Modeling`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/Urban-Nest-360-Real-Estate-Solution)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/Urban-Nest-360-Real-Estate-Solution)
 
-### 8. 📦 Vendor Performance Analysis
+### 9. 📦 Vendor Performance Analysis
 
 - Analyzed vendor profitability, purchasing efficiency, and inventory performance.
 - Performed SQL-based analysis and data processing.
@@ -147,9 +161,9 @@
 
 **Tech Stack:** `Python` `SQL` `Pandas` `SQLite` `Power BI` `Excel`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/vendor-performance-analysis)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/vendor-performance-analysis)
 
-### 9. 🎓 360° Education Business Analytics Platform
+### 10. 🎓 360° Education Business Analytics Platform
 
 - Analyzed education business data and performance indicators.
 - Explored important business metrics and trends.
@@ -157,9 +171,9 @@
 
 **Tech Stack:** `Python` `SQL` `Data Analytics` `Power BI`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/360-Education-Business-Analytics-Platform)
 
-### 10. 🛍️ Black Friday Sales Analysis
+### 11. 🛍️ Black Friday Sales Analysis
 
 - Performed exploratory data analysis on retail transaction data.
 - Analyzed customer purchasing behavior and sales patterns.
@@ -167,7 +181,7 @@
 
 **Tech Stack:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanidhya706/Black_Friday_Sale_Analysis)
+[![View Repository](<https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github>)](https://github.com/Sanidhya706/Black_Friday_Sale_Analysis)
 
 ---
 
