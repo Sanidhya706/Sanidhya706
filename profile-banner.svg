@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#10B981" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="leftViewport">
+      <rect x="21" y="81" width="478" height="406"/>
+    </clipPath>
+    <clipPath id="rightViewport">
+      <rect x="521" y="57" width="578" height="430"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    /* Pure binary luminance levels — zero photo behind text */
+    .c0 { fill: #052E22; }
+    .c1 { fill: #065F46; }
+    .c2 { fill: #059669; }
+    .c3 { fill: #10B981; }
+    .c4 { fill: #6EE7B7; }
+    .c5 { fill: #ECFDF5; }
+
+    /* Continuous top-to-bottom falling binary rain */
+    .rain-slow { animation: rainDown 9s linear infinite; opacity: 0.34; }
+    .rain-med  { animation: rainDown 6.5s linear infinite; opacity: 0.42; }
+    .rain-fast { animation: rainDown 4.8s linear infinite; opacity: 0.30; }
+    @keyframes rainDown {
+      0%   { transform: translateY(-416px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Glowing scanner moving UP and DOWN continuously */
+    .scanner { animation: scanUpDown 5.2s ease-in-out infinite; }
+    @keyframes scanUpDown {
+      0%   { transform: translateY(0px); }
+      50%  { transform: translateY(380px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Looping loading bar segments */
+    .load-seg {
+      opacity: 0.12;
+      animation: fillBar 6s ease-in-out infinite;
+    }
+    @keyframes fillBar {
+      0%, 8%   { opacity: 0.12; }
+      14%, 82% { opacity: 1; }
+      92%, 100% { opacity: 0.12; }
+    }
+
+    /* Blinking terminal cursor */
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink {
+      0%, 50%   { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+
+    /* Subtle live status pulse */
+    .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.55; }
+      50%      { opacity: 1; }
+    }
+
+    /* Staggered reveal for About Me lines */
+    .s1 { animation: streamIn 0.7s ease-out 0.3s both; }
+    .s2 { animation: streamIn 0.7s ease-out 0.8s both; }
+    .s3 { animation: streamIn 0.7s ease-out 1.3s both; }
+    .s4 { animation: streamIn 0.7s ease-out 1.8s both; }
+    @keyframes streamIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  ]]></style>
+
+  <!-- Outer Dark Grid Background -->
+  <rect width="1120" height="540" rx="14" fill="#070D0B"/>
+  <rect width="1120" height="540" rx="14" fill="url(#grid)"/>
+
+  <!-- ═══════════════ LEFT TERMINAL: BINARY MATRIX SCAN ═══════════════ -->
+  <g>
+    <rect x="20" y="20" width="480" height="500" rx="10" fill="#030806" stroke="#1E3A30" stroke-width="1.5"/>
+    <path d="M 30 20 H 490 A 10 10 0 0 1 500 30 V 56 H 20 V 30 A 10 10 0 0 1 30 20 Z" fill="#111C18"/>
+    <line x1="20" y1="56" x2="500" y2="56" stroke="#1E3A30" stroke-width="1"/>
+    <circle cx="40" cy="38" r="5.5" fill="#FF5F56"/>
+    <circle cx="58" cy="38" r="5.5" fill="#FFBD2E"/>
+    <circle cx="76" cy="38" r="5.5" fill="#27C93F"/>
+    <text x="260" y="42" text-anchor="middle" class="mono" font-size="11.5" fill="#9CA3AF">sanidhya_patidar / binary_matrix_scan.sh [ANIMATED]</text>
+
+    <!-- Top Stream Telemetry Bar -->
+    <text x="32" y="73" class="mono" font-size="9.5" fill="#34D399">[STREAMING BINARY: 60FPS]</text>
+    <text x="260" y="73" text-anchor="middle" class="mono pulse" font-size="9.5" fill="#6EE7B7">[FALLING_WORDS: ACTIVE]</text>
+    <text x="488" y="73" text-anchor="end" class="mono" font-size="9.5" fill="#34D399">[MATRIX_RAIN: ON]</text>
+    <line x1="20" y1="80" x2="500" y2="80" stroke="#142922" stroke-width="1"/>
+
+    <!-- Animated Binary Rain + Pure Binary Face + Up/Down Scanner -->
+    <g clip-path="url(#leftViewport)">
+      <g class="mono" font-size="10" fill="#10B981">
+        <g class="rain-slow"><text x="32" y="88">0</text><text x="32" y="104">1</text><text x="32" y="120">1</text><text x="32" y="136">0</text><text x="32" y="152">0</text><text x="32" y="168">0</text><text x="32" y="184">1</text><text x="32" y="200">1</text><text x="32" y="216">0</text><text x="32" y="232">1</text><text x="32" y="248">1</text><text x="32" y="264">0</text><text x="32" y="280">1</text><text x="32" y="296">0</text><text x="32" y="312">0</text><text x="32" y="328">0</text><text x="32" y="344">1</text><text x="32" y="360">1</text><text x="32" y="376">0</text><text x="32" y="392">1</text><text x="32" y="408">1</text><text x="32" y="424">0</text><text x="32" y="440">1</text><text x="32" y="456">1</text><text x="32" y="472">0</text><text x="32" y="488">0</text><text x="32" y="504">0</text><text x="32" y="520">1</text><text x="32" y="536">1</text><text x="32" y="552">0</text><text x="32" y="568">0</text><text x="32" y="584">0</text><text x="32" y="600">1</text><text x="32" y="616">1</text><text x="32" y="632">0</text><text x="32" y="648">1</text><text x="32" y="664">1</text><text x="32" y="680">0</text><text x="32" y="696">1</text><text x="32" y="712">0</text><text x="32" y="728">0</text><text x="32" y="744">0</text><text x="32" y="760">1</text><text x="32" y="776">1</text><text x="32" y="792">0</text><text x="32" y="808">1</text><text x="32" y="824">1</text><text x="32" y="840">0</text><text x="32" y="856">1</text><text x="32" y="872">1</text><text x="32" y="888">0</text><text x="32" y="904">0</text></g>
+        <g class="rain-fast"><text x="50" y="88">1</text><text x="50" y="104">1</text><text x="50" y="120">1</text><text x="50" y="136">0</text><text x="50" y="152">0</text><text x="50" y="168">1</text><text x="50" y="184">0</text><text x="50" y="200">1</text><text x="50" y="216">1</text><text x="50" y="232">1</text><text x="50" y="248">0</text><text x="50" y="264">1</text><text x="50" y="280">0</text><text x="50" y="296">0</text><text x="50" y="312">1</text><text x="50" y="328">0</text><text x="50" y="344">1</text><text x="50" y="360">1</text><text x="50" y="376">1</text><text x="50" y="392">0</text><text x="50" y="408">1</text><text x="50" y="424">1</text><text x="50" y="440">0</text><text x="50" y="456">0</text><text x="50" y="472">1</text><text x="50" y="488">1</text><text x="50" y="504">1</text><text x="50" y="520">1</text><text x="50" y="536">1</text><text x="50" y="552">0</text><text x="50" y="568">0</text><text x="50" y="584">1</text><text x="50" y="600">0</text><text x="50" y="616">1</text><text x="50" y="632">1</text><text x="50" y="648">1</text><text x="50" y="664">0</text><text x="50" y="680">1</text><text x="50" y="696">0</text><text x="50" y="712">0</text><text x="50" y="728">1</text><text x="50" y="744">0</text><text x="50" y="760">1</text><text x="50" y="776">1</text><text x="50" y="792">1</text><text x="50" y="808">0</text><text x="50" y="824">1</text><text x="50" y="840">1</text><text x="50" y="856">0</text><text x="50" y="872">0</text><text x="50" y="888">1</text><text x="50" y="904">1</text></g>
+        <g class="rain-med"><text x="68" y="88">0</text><text x="68" y="104">0</text><text x="68" y="120">0</text><text x="68" y="136">0</text><text x="68" y="152">1</text><text x="68" y="168">1</text><text x="68" y="184">0</text><text x="68" y="200">1</text><text x="68" y="216">1</text><text x="68" y="232">0</text><text x="68" y="248">1</text><text x="68" y="264">0</text><text x="68" y="280">0</text><text x="68" y="296">1</text><text x="68" y="312">0</text><text x="68" y="328">1</text><text x="68" y="344">1</text><text x="68" y="360">0</text><text x="68" y="376">1</text><text x="68" y="392">1</text><text x="68" y="408">0</text><text x="68" y="424">0</text><text x="68" y="440">0</text><text x="68" y="456">1</text><text x="68" y="472">0</text><text x="68" y="488">0</text><text x="68" y="504">0</text><text x="68" y="520">0</text><text x="68" y="536">0</text><text x="68" y="552">0</text><text x="68" y="568">1</text><text x="68" y="584">1</text><text x="68" y="600">0</text><text x="68" y="616">1</text><text x="68" y="632">1</text><text x="68" y="648">0</text><text x="68" y="664">1</text><text x="68" y="680">0</text><text x="68" y="696">0</text><text x="68" y="712">1</text><text x="68" y="728">0</text><text x="68" y="744">1</text><text x="68" y="760">1</text><text x="68" y="776">0</text><text x="68" y="792">1</text><text x="68" y="808">1</text><text x="68" y="824">0</text><text x="68" y="840">0</text><text x="68" y="856">0</text><text x="68" y="872">1</text><text x="68" y="888">0</text><text x="68" y="904">0</text></g>
+        <g class="rain-med"><text x="444" y="88">0</text><text x="444" y="104">1</text><text x="444" y="120">0</text><text x="444" y="136">0</text><text x="444" y="152">0</text><text x="444" y="168">1</text><text x="444" y="184">0</text><text x="444" y="200">1</text><text x="444" y="216">0</text><text x="444" y="232">0</text><text x="444" y="248">1</text><text x="444" y="264">0</text><text x="444" y="280">0</text><text x="444" y="296">0</text><text x="444" y="312">0</text><text x="444" y="328">0</text><text x="444" y="344">0</text><text x="444" y="360">0</text><text x="444" y="376">1</text><text x="444" y="392">1</text><text x="444" y="408">1</text><text x="444" y="424">0</text><text x="444" y="440">1</text><text x="444" y="456">1</text><text x="444" y="472">0</text><text x="444" y="488">0</text><text x="444" y="504">0</text><text x="444" y="520">1</text><text x="444" y="536">0</text><text x="444" y="552">0</text><text x="444" y="568">0</text><text x="444" y="584">1</text><text x="444" y="600">0</text><text x="444" y="616">1</text><text x="444" y="632">0</text><text x="444" y="648">0</text><text x="444" y="664">1</text><text x="444" y="680">0</text><text x="444" y="696">0</text><text x="444" y="712">0</text><text x="444" y="728">0</text><text x="444" y="744">0</text><text x="444" y="760">0</text><text x="444" y="776">0</text><text x="444" y="792">1</text><text x="444" y="808">1</text><text x="444" y="824">1</text><text x="444" y="840">0</text><text x="444" y="856">1</text><text x="444" y="872">1</text><text x="444" y="888">0</text><text x="444" y="904">0</text></g>
+        <g class="rain-fast"><text x="462" y="88">0</text><text x="462" y="104">1</text><text x="462" y="120">1</text><text x="462" y="136">1</text><text x="462" y="152">1</text><text x="462" y="168">1</text><text x="462" y="184">1</text><text x="462" y="200">1</text><text x="462" y="216">0</text><text x="462" y="232">1</text><text x="462" y="248">1</text><text x="462" y="264">0</text><text x="462" y="280">1</text><text x="462" y="296">1</text><text x="462" y="312">0</text><text x="462" y="328">0</text><text x="462" y="344">0</text><text x="462" y="360">1</text><text x="462" y="376">1</text><text x="462" y="392">0</text><text x="462" y="408">0</text><text x="462" y="424">0</text><text x="462" y="440">1</text><text x="462" y="456">1</text><text x="462" y="472">0</text><text x="462" y="488">1</text><text x="462" y="504">0</text><text x="462" y="520">1</text><text x="462" y="536">1</text><text x="462" y="552">1</text><text x="462" y="568">1</text><text x="462" y="584">1</text><text x="462" y="600">1</text><text x="462" y="616">1</text><text x="462" y="632">0</text><text x="462" y="648">1</text><text x="462" y="664">1</text><text x="462" y="680">0</text><text x="462" y="696">1</text><text x="462" y="712">1</text><text x="462" y="728">0</text><text x="462" y="744">0</text><text x="462" y="760">0</text><text x="462" y="776">1</text><text x="462" y="792">1</text><text x="462" y="808">0</text><text x="462" y="824">0</text><text x="462" y="840">0</text><text x="462" y="856">1</text><text x="462" y="872">1</text><text x="462" y="888">0</text><text x="462" y="904">1</text></g>
+        <g class="rain-slow"><text x="480" y="88">0</text><text x="480" y="104">1</text><text x="480" y="120">1</text><text x="480" y="136">1</text><text x="480" y="152">0</text><text x="480" y="168">1</text><text x="480" y="184">1</text><text x="480" y="200">1</text><text x="480" y="216">0</text><text x="480" y="232">0</text><text x="480" y="248">1</text><text x="480" y="264">0</text><text x="480" y="280">1</text><text x="480" y="296">1</text><text x="480" y="312">1</text><text x="480" y="328">0</text><text x="480" y="344">1</text><text x="480" y="360">0</text><text x="480" y="376">1</text><text x="480" y="392">0</text><text x="480" y="408">1</text><text x="480" y="424">0</text><text x="480" y="440">0</text><text x="480" y="456">0</text><text x="480" y="472">0</text><text x="480" y="488">1</text><text x="480" y="504">0</text><text x="480" y="520">1</text><text x="480" y="536">1</text><text x="480" y="552">1</text><text x="480" y="568">0</text><text x="480" y="584">1</text><text x="480" y="600">1</text><text x="480" y="616">1</text><text x="480" y="632">0</text><text x="480" y="648">0</text><text x="480" y="664">1</text><text x="480" y="680">0</text><text x="480" y="696">1</text><text x="480" y="712">1</text><text x="480" y="728">1</text><text x="480" y="744">0</text><text x="480" y="760">1</text><text x="480" y="776">0</text><text x="480" y="792">1</text><text x="480" y="808">0</text><text x="480" y="824">1</text><text x="480" y="840">0</text><text x="480" y="856">0</text><text x="480" y="872">0</text><text x="480" y="888">0</text><text x="480" y="904">1</text></g>
+      </g>
+
+      <g class="mono" font-size="8.4" xml:space="preserve" style="white-space: pre;">
+        <text x="224.7" y="106.6"><tspan class="c2">0</tspan><tspan class="c1">010000</tspan><tspan class="c0">0</tspan><tspan class="c1">10000</tspan><tspan class="c2">00</tspan><tspan class="c3">0</tspan></text>
+        <text x="204.4" y="115.0"><tspan class="c1">1</tspan><tspan class="c0">01100111001001011101</tspan><tspan class="c1">0</tspan><tspan class="c2">1</tspan></text>
+        <text x="189.3" y="123.4"><tspan class="c2">0</tspan><tspan class="c0">110000100011110110100</tspan><tspan class="c1">0</tspan><tspan class="c0">0111</tspan></text>
+        <text x="179.2" y="131.8"><tspan class="c2">0</tspan><tspan class="c0">1000111001011101001</tspan><tspan class="c1">1</tspan><tspan class="c0">11</tspan><tspan class="c1">0</tspan><tspan class="c0">010000</tspan></text>
+        <text x="174.2" y="140.2"><tspan class="c1">0</tspan><tspan class="c0">1011110011011010100100100110011</tspan><tspan class="c2">0</tspan></text>
+        <text x="169.1" y="148.6"><tspan class="c0">00001000101100111110000100000000010</tspan></text>
+        <text x="164.1" y="157.0"><tspan class="c1">0</tspan><tspan class="c0">11001011000111110</tspan><tspan class="c1">0</tspan><tspan class="c2">01</tspan><tspan class="c3">100</tspan><tspan class="c2">0010</tspan><tspan class="c3">1</tspan><tspan class="c2">0</tspan><tspan class="c1">1</tspan><tspan class="c0">100100</tspan></text>
+        <text x="164.1" y="165.4"><tspan class="c0">0000111010</tspan><tspan class="c1">0</tspan><tspan class="c2">1</tspan><tspan class="c3">01111</tspan><tspan class="c4">1</tspan><tspan class="c5">10010001</tspan><tspan class="c4">0010</tspan><tspan class="c3">0</tspan><tspan class="c1">0</tspan><tspan class="c0">000010</tspan></text>
+        <text x="164.1" y="173.8"><tspan class="c0">00011101</tspan><tspan class="c1">0</tspan><tspan class="c2">1</tspan><tspan class="c4">10</tspan><tspan class="c5">111001000101001</tspan><tspan class="c4">1011</tspan><tspan class="c3">0</tspan><tspan class="c0">100100</tspan></text>
+        <text x="164.1" y="182.2"><tspan class="c0">011010</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c4">1001</tspan><tspan class="c5">10010101100000</tspan><tspan class="c4">10100</tspan><tspan class="c3">1</tspan><tspan class="c1">1</tspan><tspan class="c0">01000</tspan></text>
+        <text x="164.1" y="190.6"><tspan class="c0">110000</tspan><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c4">0110</tspan><tspan class="c5">10010100111000011</tspan><tspan class="c4">101</tspan><tspan class="c1">1</tspan><tspan class="c0">1100</tspan><tspan class="c2">1</tspan></text>
+        <text x="164.1" y="199.0"><tspan class="c1">0</tspan><tspan class="c0">10011</tspan><tspan class="c3">1</tspan><tspan class="c4">10101</tspan><tspan class="c5">0100110110111</tspan><tspan class="c4">11</tspan><tspan class="c3">100</tspan><tspan class="c4">11</tspan><tspan class="c2">0</tspan><tspan class="c0">1101</tspan></text>
+        <text x="169.1" y="207.4"><tspan class="c0">1011</tspan><tspan class="c2">1</tspan><tspan class="c4">11</tspan><tspan class="c3">01</tspan><tspan class="c2">0011</tspan><tspan class="c1">0</tspan><tspan class="c2">0</tspan><tspan class="c3">1</tspan><tspan class="c4">0</tspan><tspan class="c5">000</tspan><tspan class="c4">0</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c1">0</tspan><tspan class="c2">1</tspan><tspan class="c3">10111</tspan><tspan class="c4">00</tspan><tspan class="c0">001</tspan></text>
+        <text x="169.1" y="215.8"><tspan class="c3">0</tspan><tspan class="c2">0</tspan><tspan class="c0">10</tspan><tspan class="c3">0</tspan><tspan class="c4">01</tspan><tspan class="c3">01</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c1">11</tspan><tspan class="c3">0</tspan><tspan class="c2">11</tspan><tspan class="c3">1</tspan><tspan class="c4">0</tspan><tspan class="c5">11</tspan><tspan class="c3">0110</tspan><tspan class="c1">1</tspan><tspan class="c2">0</tspan><tspan class="c3">1</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c4">000</tspan><tspan class="c1">0</tspan><tspan class="c2">1</tspan><tspan class="c4">0</tspan></text>
+        <text x="169.1" y="224.2"><tspan class="c3">0</tspan><tspan class="c4">0</tspan><tspan class="c3">1</tspan><tspan class="c0">1</tspan><tspan class="c3">1</tspan><tspan class="c4">1100</tspan><tspan class="c3">1</tspan><tspan class="c4">1</tspan><tspan class="c3">01</tspan><tspan class="c5">1</tspan><tspan class="c4">0</tspan><tspan class="c3">11</tspan><tspan class="c4">1</tspan><tspan class="c5">10</tspan><tspan class="c4">1</tspan><tspan class="c3">0</tspan><tspan class="c4">11</tspan><tspan class="c3">1</tspan><tspan class="c4">0111</tspan><tspan class="c5">0</tspan><tspan class="c4">1</tspan><tspan class="c5">0</tspan><tspan class="c2">01</tspan><tspan class="c5">0</tspan></text>
+        <text x="174.2" y="232.6"><tspan class="c3">0</tspan><tspan class="c4">1</tspan><tspan class="c1">0</tspan><tspan class="c3">1</tspan><tspan class="c4">00</tspan><tspan class="c5">111</tspan><tspan class="c4">0</tspan><tspan class="c5">1</tspan><tspan class="c4">111111</tspan><tspan class="c5">01</tspan><tspan class="c4">0010</tspan><tspan class="c5">000000</tspan><tspan class="c4">00</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c5">0</tspan></text>
+        <text x="179.2" y="241.0"><tspan class="c3">0</tspan><tspan class="c1">1</tspan><tspan class="c3">1</tspan><tspan class="c4">10</tspan><tspan class="c5">00100111</tspan><tspan class="c4">000</tspan><tspan class="c5">010</tspan><tspan class="c4">01</tspan><tspan class="c5">110101</tspan><tspan class="c4">101</tspan><tspan class="c3">11</tspan></text>
+        <text x="179.2" y="249.4"><tspan class="c5">0</tspan><tspan class="c3">1</tspan><tspan class="c2">0</tspan><tspan class="c4">1111</tspan><tspan class="c5">11001</tspan><tspan class="c4">1011</tspan><tspan class="c5">10</tspan><tspan class="c4">1101</tspan><tspan class="c5">01111</tspan><tspan class="c4">100</tspan><tspan class="c3">0</tspan><tspan class="c4">0</tspan></text>
+        <text x="184.2" y="257.8"><tspan class="c4">1</tspan><tspan class="c3">101</tspan><tspan class="c4">110</tspan><tspan class="c5">01010</tspan><tspan class="c4">1</tspan><tspan class="c3">11</tspan><tspan class="c4">111</tspan><tspan class="c3">11</tspan><tspan class="c4">1</tspan><tspan class="c5">11000</tspan><tspan class="c4">10</tspan><tspan class="c3">0</tspan><tspan class="c5">0</tspan></text>
+        <text x="194.4" y="266.2"><tspan class="c4">0</tspan><tspan class="c3">1</tspan><tspan class="c4">1100</tspan><tspan class="c5">10</tspan><tspan class="c4">1</tspan><tspan class="c3">0100</tspan><tspan class="c4">100</tspan><tspan class="c3">10</tspan><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c4">01</tspan><tspan class="c5">1</tspan><tspan class="c4">1110</tspan></text>
+        <text x="199.4" y="274.6"><tspan class="c4">0110011</tspan><tspan class="c3">0</tspan><tspan class="c2">000</tspan><tspan class="c3">1</tspan><tspan class="c4">0001</tspan><tspan class="c3">0111</tspan><tspan class="c4">1110</tspan><tspan class="c3">0</tspan></text>
+        <text x="204.4" y="283.0"><tspan class="c3">001</tspan><tspan class="c4">000000</tspan><tspan class="c3">0111</tspan><tspan class="c4">1</tspan><tspan class="c3">0</tspan><tspan class="c4">0111001</tspan><tspan class="c3">0</tspan><tspan class="c5">1</tspan></text>
+        <text x="194.4" y="291.4"><tspan class="c4">0</tspan><tspan class="c1">0</tspan><tspan class="c2">0</tspan><tspan class="c3">1000</tspan><tspan class="c4">0111</tspan><tspan class="c5">011111100</tspan><tspan class="c4">11</tspan><tspan class="c3">1000</tspan></text>
+        <text x="189.3" y="299.8"><tspan class="c4">0</tspan><tspan class="c1">1</tspan><tspan class="c0">0</tspan><tspan class="c2">0</tspan><tspan class="c4">1</tspan><tspan class="c3">1</tspan><tspan class="c2">101</tspan><tspan class="c3">10</tspan><tspan class="c4">111</tspan><tspan class="c5">11</tspan><tspan class="c4">0011</tspan><tspan class="c3">1</tspan><tspan class="c2">11</tspan><tspan class="c3">0</tspan><tspan class="c4">10</tspan><tspan class="c0">1</tspan><tspan class="c1">1</tspan><tspan class="c5">1</tspan></text>
+        <text x="184.2" y="308.2"><tspan class="c4">0</tspan><tspan class="c2">1</tspan><tspan class="c0">01</tspan><tspan class="c2">1</tspan><tspan class="c4">00</tspan><tspan class="c3">11</tspan><tspan class="c2">1001011100001</tspan><tspan class="c3">0</tspan><tspan class="c4">1000</tspan><tspan class="c2">1</tspan><tspan class="c0">0</tspan><tspan class="c2">0</tspan><tspan class="c4">1</tspan><tspan class="c5">1</tspan></text>
+        <text x="164.1" y="316.6"><tspan class="c4">1</tspan><tspan class="c3">1110</tspan><tspan class="c2">1</tspan><tspan class="c1">0</tspan><tspan class="c0">1</tspan><tspan class="c2">0</tspan><tspan class="c4">001111</tspan><tspan class="c3">0111011</tspan><tspan class="c4">111110010</tspan><tspan class="c2">1</tspan><tspan class="c0">0</tspan><tspan class="c1">1</tspan><tspan class="c3">11</tspan><tspan class="c2">10</tspan><tspan class="c3">10</tspan></text>
+        <text x="143.9" y="325.0"><tspan class="c4">0</tspan><tspan class="c3">10</tspan><tspan class="c2">10</tspan><tspan class="c3">1001</tspan><tspan class="c2">00</tspan><tspan class="c1">1</tspan><tspan class="c2">1</tspan><tspan class="c4">1101111000100</tspan><tspan class="c5">100101</tspan><tspan class="c4">001</tspan><tspan class="c2">0</tspan><tspan class="c1">1</tspan><tspan class="c2">11</tspan><tspan class="c3">1001</tspan><tspan class="c2">000</tspan><tspan class="c3">0</tspan><tspan class="c4">10</tspan></text>
+        <text x="118.6" y="333.4"><tspan class="c4">10</tspan><tspan class="c3">011</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">01</tspan><tspan class="c3">10011</tspan><tspan class="c2">111</tspan><tspan class="c3">1</tspan><tspan class="c4">10110</tspan><tspan class="c5">01</tspan><tspan class="c4">111</tspan><tspan class="c5">0110011010</tspan><tspan class="c4">01</tspan><tspan class="c1">00</tspan><tspan class="c2">01</tspan><tspan class="c3">10100</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">100</tspan><tspan class="c3">01</tspan><tspan class="c4">10</tspan></text>
+        <text x="93.4" y="341.8"><tspan class="c4">11</tspan><tspan class="c3">1101000110</tspan><tspan class="c2">1</tspan><tspan class="c3">0101111</tspan><tspan class="c2">10</tspan><tspan class="c4">0</tspan><tspan class="c5">101001110000110000111</tspan><tspan class="c4">1</tspan><tspan class="c1">0</tspan><tspan class="c2">101</tspan><tspan class="c3">11010</tspan><tspan class="c2">11</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c2">11</tspan><tspan class="c3">0110</tspan><tspan class="c4">01</tspan></text>
+        <text x="88.3" y="350.2"><tspan class="c3">000010000000</tspan><tspan class="c2">1</tspan><tspan class="c3">001001000</tspan><tspan class="c2">00</tspan><tspan class="c5">101001001001110100110</tspan><tspan class="c2">01110</tspan><tspan class="c3">110</tspan><tspan class="c4">01</tspan><tspan class="c3">0</tspan><tspan class="c2">0</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c3">111110001</tspan></text>
+        <text x="88.3" y="358.6"><tspan class="c3">101111101111</tspan><tspan class="c2">1</tspan><tspan class="c3">010000101</tspan><tspan class="c2">00</tspan><tspan class="c3">1</tspan><tspan class="c5">0111011100010011010</tspan><tspan class="c3">10</tspan><tspan class="c2">1001</tspan><tspan class="c3">1</tspan><tspan class="c1">110</tspan><tspan class="c2">0</tspan><tspan class="c3">0</tspan><tspan class="c1">1</tspan><tspan class="c3">00</tspan><tspan class="c2">0</tspan><tspan class="c3">00111101</tspan></text>
+        <text x="88.3" y="367.0"><tspan class="c3">110000001111</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">10</tspan><tspan class="c1">01</tspan><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">1</tspan><tspan class="c3">001</tspan><tspan class="c4">0</tspan><tspan class="c5">0010011100110010</tspan><tspan class="c3">1010</tspan><tspan class="c2">1</tspan><tspan class="c3">01</tspan><tspan class="c2">0</tspan><tspan class="c1">1111</tspan><tspan class="c2">10</tspan><tspan class="c3">10</tspan><tspan class="c2">1</tspan><tspan class="c3">01101001</tspan></text>
+        <text x="88.3" y="375.4"><tspan class="c3">1011101000011</tspan><tspan class="c2">000</tspan><tspan class="c1">0</tspan><tspan class="c0">10</tspan><tspan class="c2">0</tspan><tspan class="c3">0001111</tspan><tspan class="c4">1</tspan><tspan class="c5">01011110101110</tspan><tspan class="c3">0110</tspan><tspan class="c2">0110</tspan><tspan class="c1">1</tspan><tspan class="c2">011001</tspan><tspan class="c3">01000011011</tspan></text>
+        <text x="88.3" y="383.8"><tspan class="c3">1</tspan><tspan class="c2">1</tspan><tspan class="c3">110101011101001</tspan><tspan class="c2">1</tspan><tspan class="c1">10011</tspan><tspan class="c2">1</tspan><tspan class="c3">00110</tspan><tspan class="c4">1</tspan><tspan class="c5">10011000001</tspan><tspan class="c3">001010</tspan><tspan class="c2">0001011011</tspan><tspan class="c3">1001101111</tspan><tspan class="c2">1</tspan></text>
+        <text x="88.3" y="392.2"><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c2">0</tspan><tspan class="c3">01011001001101001</tspan><tspan class="c2">10</tspan><tspan class="c1">1011</tspan><tspan class="c2">01</tspan><tspan class="c3">01</tspan><tspan class="c4">0</tspan><tspan class="c5">010100011</tspan><tspan class="c3">01100</tspan><tspan class="c2">0</tspan><tspan class="c1">1</tspan><tspan class="c2">00101</tspan><tspan class="c3">010001100100011</tspan><tspan class="c2">0</tspan></text>
+        <text x="88.3" y="400.6"><tspan class="c1">1</tspan><tspan class="c3">0</tspan><tspan class="c2">1</tspan><tspan class="c3">00100110111010100100</tspan><tspan class="c2">110</tspan><tspan class="c1">110</tspan><tspan class="c2">00</tspan><tspan class="c3">1</tspan><tspan class="c5">0100001</tspan><tspan class="c3">111</tspan><tspan class="c2">10</tspan><tspan class="c1">01</tspan><tspan class="c2">1</tspan><tspan class="c3">0</tspan><tspan class="c2">110</tspan><tspan class="c3">1111110111101010</tspan><tspan class="c2">1</tspan></text>
+        <text x="88.3" y="409.0"><tspan class="c1">1</tspan><tspan class="c2">0</tspan><tspan class="c3">0111110111011100110001000</tspan><tspan class="c2">01</tspan><tspan class="c1">11</tspan><tspan class="c2">0</tspan><tspan class="c3">0</tspan><tspan class="c5">11110</tspan><tspan class="c3">01</tspan><tspan class="c2">111000</tspan><tspan class="c3">01101110110000101011</tspan><tspan class="c2">01</tspan></text>
+        <text x="88.3" y="417.4"><tspan class="c1">1</tspan><tspan class="c2">0</tspan><tspan class="c3">0100000101110001111100101110</tspan><tspan class="c2">0</tspan><tspan class="c3">0</tspan><tspan class="c4">1</tspan><tspan class="c3">0</tspan><tspan class="c5">001</tspan><tspan class="c3">00</tspan><tspan class="c2">1</tspan><tspan class="c1">0</tspan><tspan class="c2">11010</tspan><tspan class="c3">10100001000010101111</tspan><tspan class="c2">01</tspan></text>
+        <text x="88.3" y="425.8"><tspan class="c1">1</tspan><tspan class="c2">1</tspan><tspan class="c3">000111101011110101010110000111</tspan><tspan class="c2">00</tspan><tspan class="c3">11</tspan><tspan class="c2">001</tspan><tspan class="c1">1</tspan><tspan class="c2">1110</tspan><tspan class="c3">01100100111100101111010</tspan><tspan class="c2">0</tspan></text>
+        <text x="88.3" y="434.2"><tspan class="c1">1</tspan><tspan class="c2">1</tspan><tspan class="c3">0111000111100100001110011011</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">110</tspan><tspan class="c1">1</tspan><tspan class="c2">101101</tspan><tspan class="c3">1001010000001110101100011</tspan><tspan class="c2">1</tspan></text>
+        <text x="88.3" y="442.6"><tspan class="c0">1</tspan><tspan class="c2">0</tspan><tspan class="c3">111110011011011111101110101</tspan><tspan class="c2">01</tspan><tspan class="c3">1</tspan><tspan class="c2">1</tspan><tspan class="c3">1</tspan><tspan class="c2">00110000</tspan><tspan class="c3">0000011100001110111000</tspan><tspan class="c2">00</tspan><tspan class="c3">1</tspan><tspan class="c2">0</tspan></text>
+        <text x="88.3" y="451.0"><tspan class="c1">0</tspan><tspan class="c2">1</tspan><tspan class="c3">1010010111101100101100110011</tspan><tspan class="c2">10</tspan><tspan class="c3">1</tspan><tspan class="c2">0</tspan><tspan class="c1">0</tspan><tspan class="c3">01</tspan><tspan class="c2">1001</tspan><tspan class="c3">10111101100011011011000</tspan><tspan class="c2">10</tspan><tspan class="c3">1</tspan><tspan class="c2">1</tspan></text>
+        <text x="88.3" y="459.4"><tspan class="c0">1</tspan><tspan class="c1">1</tspan><tspan class="c3">00011000000110010101011011011</tspan><tspan class="c2">0</tspan><tspan class="c3">0</tspan><tspan class="c1">0</tspan><tspan class="c2">0</tspan><tspan class="c3">1</tspan><tspan class="c2">10</tspan><tspan class="c3">0</tspan><tspan class="c2">01</tspan><tspan class="c3">01100111111001001000011</tspan><tspan class="c2">1100</tspan></text>
+      </g>
+
+      <g class="scanner">
+        <rect x="20" y="81" width="480" height="26" fill="url(#scanGrad)"/>
+        <line x1="20" y1="94" x2="500" y2="94" stroke="#A7F3D0" stroke-width="1.8" filter="url(#glow)"/>
+      </g>
+    </g>
+
+    <!-- Bottom Telemetry Bar -->
+    <line x1="20" y1="488" x2="500" y2="488" stroke="#1E3A30" stroke-width="1"/>
+    <text x="32" y="508" class="mono" font-size="9.5" fill="#6EE7B7">[SCAN: UP &#x2195; DOWN]</text>
+    <text x="260" y="508" text-anchor="middle" class="mono" font-size="9.5" fill="#9CA3AF">[MODEL: SANIDHYA_PATIDAR]</text>
+    <text x="488" y="508" text-anchor="end" class="mono" font-size="9.5" fill="#34D399">[DATA_FLOW: 1024KB/S]</text>
+  </g>
+
+  <!-- ═══════════════ RIGHT TERMINAL: ABOUT ME ═══════════════ -->
+  <g>
+    <rect x="520" y="20" width="580" height="500" rx="10" fill="#0B1311" stroke="#1E3A30" stroke-width="1.5"/>
+    <path d="M 530 20 H 1090 A 10 10 0 0 1 1100 30 V 56 H 520 V 30 A 10 10 0 0 1 530 20 Z" fill="#111C18"/>
+    <line x1="520" y1="56" x2="1100" y2="56" stroke="#1E3A30" stroke-width="1"/>
+    <circle cx="540" cy="38" r="5.5" fill="#FF5F56"/>
+    <circle cx="558" cy="38" r="5.5" fill="#FFBD2E"/>
+    <circle cx="576" cy="38" r="5.5" fill="#27C93F"/>
+    <text x="810" y="42" text-anchor="middle" class="mono" font-size="11.5" fill="#9CA3AF">sanidhya_patidar / README.md [ANIMATED_VIEW]</text>
+
+    <g clip-path="url(#rightViewport)">
+      <!-- Command & Animated Loading Bar -->
+      <text x="540" y="77" class="mono" font-size="11.5" fill="#10B981">$ cat README.md --stream --animate</text>
+      <text x="540" y="96" class="mono" font-size="11.5" fill="#9CA3AF">&gt; Loading profile data... [</text>
+      <rect x="736" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.15s"/>
+      <rect x="745" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.26s"/>
+      <rect x="754" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.37s"/>
+      <rect x="763" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.48s"/>
+      <rect x="772" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.59s"/>
+      <rect x="781" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.70s"/>
+      <rect x="790" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.81s"/>
+      <rect x="799" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:0.92s"/>
+      <rect x="808" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.03s"/>
+      <rect x="817" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.14s"/>
+      <rect x="826" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.25s"/>
+      <rect x="835" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.36s"/>
+      <rect x="844" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.47s"/>
+      <rect x="853" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.58s"/>
+      <rect x="862" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.69s"/>
+      <rect x="871" y="87" width="6.5" height="11" rx="1" fill="#10B981" class="load-seg" style="animation-delay:1.80s"/>
+      <text x="883" y="96" class="mono" font-size="11.5" fill="#6EE7B7">] 100%</text>
+      <rect x="936" y="86" width="7" height="12" fill="#6EE7B7" class="cursor"/>
+
+      <!-- About Me Header -->
+      <text x="540" y="126" class="sans s1" font-size="17" font-weight="700" fill="#ECFDF5">&#x1F33F; About Me</text>
+
+      <!-- Blockquote -->
+      <g class="s1">
+        <rect x="540" y="137" width="540" height="44" rx="6" fill="#064E3B" fill-opacity="0.38"/>
+        <rect x="540" y="137" width="4" height="44" rx="2" fill="#10B981"/>
+        <text x="556" y="155" class="sans" font-size="12.5" font-weight="600" fill="#D1FAE5">Passionate about transforming data into meaningful insights and</text>
+        <text x="556" y="172" class="sans" font-size="12.5" font-weight="600" fill="#D1FAE5">building intelligent solutions that solve real-world problems.</text>
+      </g>
+
+      <!-- Intro -->
+      <g class="sans s2" font-size="12.3" fill="#D1D5DB">
+        <text x="540" y="203">I'm a Computer Science and Engineering graduate specializing in <tspan font-weight="700" fill="#6EE7B7">Artificial</tspan></text>
+        <text x="540" y="219"><tspan font-weight="700" fill="#6EE7B7">Intelligence and Machine Learning</tspan>, with a strong interest in developing</text>
+        <text x="540" y="235">data-driven and intelligent applications.</text>
+      </g>
+
+      <!-- Bullet Points -->
+      <g class="sans s3" font-size="11.8" fill="#D1D5DB">
+        <text x="540" y="261">&#x2022; &#x1F9E0; <tspan font-weight="700" fill="#6EE7B7">AI &amp; Machine Learning:</tspan> Exploring ML, Deep Learning, NLP, and</text>
+        <text x="560" y="276">predictive modeling.</text>
+
+        <text x="540" y="298">&#x2022; &#x1F4CA; <tspan font-weight="700" fill="#6EE7B7">Data Analytics:</tspan> Working with Python, SQL, data visualization, and</text>
+        <text x="560" y="313">business intelligence to uncover actionable insights.</text>
+
+        <text x="540" y="335">&#x2022; &#x1F916; <tspan font-weight="700" fill="#6EE7B7">Intelligent Applications:</tspan> Interested in building practical AI</text>
+        <text x="560" y="350">solutions using machine learning and deep learning.</text>
+
+        <text x="540" y="372">&#x2022; &#x26A1; <tspan font-weight="700" fill="#6EE7B7">Exploring Next:</tspan> Generative AI, LLMs, RAG, Agentic AI, and</text>
+        <text x="560" y="387">backend development with FastAPI.</text>
+
+        <text x="540" y="409">&#x2022; &#x1F3AF; <tspan font-weight="700" fill="#6EE7B7">My Vision:</tspan> Bridging the gap between data, intelligence, and</text>
+        <text x="560" y="424">real-world impact.</text>
+      </g>
+
+      <!-- Tagline -->
+      <g class="s4">
+        <line x1="540" y1="440" x2="1080" y2="440" stroke="#1E3A30" stroke-width="1"/>
+        <text x="540" y="460" class="sans" font-size="13.5" font-weight="700" fill="#A7F3D0">&#x1F4A1; Think. Build. Learn. Innovate.</text>
+        <text x="540" y="477" class="sans" font-size="11.8" font-style="italic" fill="#9CA3AF">Turning curiosity into code and data into intelligent solutions.</text>
+      </g>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <line x1="520" y1="488" x2="1100" y2="488" stroke="#1E3A30" stroke-width="1"/>
+    <text x="540" y="508" class="mono" font-size="9.5" fill="#6EE7B7">[STREAMING RENDER]</text>
+    <text x="810" y="508" text-anchor="middle" class="mono" font-size="9.5" fill="#9CA3AF">[LINES: 01-26]</text>
+    <text x="1072" y="508" text-anchor="end" class="mono" font-size="9.5" fill="#34D399">[sanidhya@github:~]</text>
+    <rect x="1078" y="498" width="6.5" height="11" fill="#6EE7B7" class="cursor"/>
+  </g>
+</svg>
