@@ -31,13 +31,6 @@
 
 </div>
 
----
-
-</div>
-
-<br/>
-
----
 
 ## 🧰 Technical Skills
 
