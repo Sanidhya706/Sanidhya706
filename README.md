@@ -33,15 +33,6 @@
 
 ---
 
-<!-- ═══════════════ CENTERED SKILL ANIMATION ═══════════════ -->
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=6EE7B7&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
-    alt="Machine Learning | Deep Learning | NLP | Explainable AI | Data Analytics"
-  />
-</a>
-
 </div>
 
 <br/>
