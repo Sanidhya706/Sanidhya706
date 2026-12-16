@@ -46,35 +46,6 @@
 
 <br/>
 
-<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-166534?style=flat-square&amp;logo=python&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-047857?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always-Learning-065F46?style=flat-square" />
-</p>
-
----
-
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
-
-## 🌿 About Me
-
-> **Passionate about transforming data into meaningful insights and building intelligent solutions that solve real-world problems.**
-
-I'm a Computer Science and Engineering graduate specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in developing data-driven and intelligent applications.
-
-- 🧠 **AI & Machine Learning:** Exploring ML, Deep Learning, NLP, and predictive modeling.
-- 📊 **Data Analytics:** Working with Python, SQL, data visualization, and business intelligence to uncover actionable insights.
-- 🤖 **Intelligent Applications:** Interested in building practical AI solutions using machine learning and deep learning.
-- ⚡ **Exploring Next:** Generative AI, LLMs, RAG, Agentic AI, and backend development with FastAPI.
-- 🎯 **My Vision:** Bridging the gap between data, intelligence, and real-world impact.
-
-### 💡 Think. Build. Learn. Innovate.
-
-*Turning curiosity into code and data into intelligent solutions.*
-
-
 ---
 
 ## 🧰 Technical Skills
