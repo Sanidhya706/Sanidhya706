@@ -1,18 +1,18 @@
-<!-- ═══════════════ NEW TERMINAL BANNER & ABOUT ME ═══════════════ -->
-
 <div align="center">
-  <img src="banner.png" width="100%" alt="Sanidhya Patidar - AI & Machine Learning Engineer Terminal Banner" />
+  <img src="./assets/profile-banner.gif" width="100%" alt="Sanidhya Patidar - AI & ML Engineer" />
+
+  <br/><br/>
+
+  <!-- ═══════════════ CENTERED SKILL ANIMATION ═══════════════ -->
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=6EE7B7&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
+      alt="Machine Learning | Deep Learning | NLP | Explainable AI | Data Analytics"
+    />
+  </a>
 </div>
 
-<br/>
-
-<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-166534?style=flat-square&amp;logo=python&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-047857?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always-Learning-065F46?style=flat-square" />
-</p>
+---
 <!-- ═══════════════ NAME BANNER ═══════════════ -->
 
 <div align="center">
