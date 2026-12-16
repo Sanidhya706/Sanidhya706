@@ -1,29 +1,37 @@
+<!-- ═══════════════ HEADER & TYPING ANIMATION ═══════════════ -->
+
 <div align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Sanidhya Patidar - AI & ML Engineer" />
 
-  <br/><br/>
+<h1>Hi, I'm Sanidhya Patidar 👋</h1>
 
-  <!-- ═══════════════ CENTERED SKILL ANIMATION ═══════════════ -->
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=6EE7B7&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=60&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
-      alt="Machine Learning | Deep Learning | NLP | Explainable AI | Data Analytics"
-    />
-  </a>
+<p><strong>Computer Science &amp; Engineering • Artificial Intelligence &amp; Machine Learning</strong></p>
+
+<a href="https://git.io/typing-svg">
+  <img
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=6EE7B7&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=55&amp;repeat=true&amp;lines=Machine+Learning;Deep+Learning;Data+Science;Natural+Language+Processing+%28NLP%29;Explainable+AI+%28XAI%29;Data+Analytics"
+    alt="Machine Learning | Deep Learning | Data Science | NLP | Explainable AI | Data Analytics"
+  />
+</a>
+
+<br/>
+
+<!-- ═══════════════ ANIMATED TERMINAL BANNER (BINARY FACE + ABOUT ME) ═══════════════ -->
+
+<img src="./profile-banner.svg" width="100%" alt="Sanidhya Patidar Animated Binary Portrait and About Me" />
+
+<br/><br/>
+
+<!-- ═══════════════ PROFILE BADGES ═══════════════ -->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-166534?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img src="https://img.shields.io/badge/Data-Driven%20Thinker-047857?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always-Learning-065F46?style=flat-square" />
+</p>
+
 </div>
 
 ---
-<!-- ═══════════════ NAME BANNER ═══════════════ -->
-
-<div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:064E3B,50:047857,100:10B981&amp;height=145&amp;section=header&amp;text=SANIDHYA%20PATIDAR&amp;fontSize=46&amp;fontColor=D1FAE5&amp;fontFamily=Montserrat&amp;fontAlign=50&amp;fontAlignY=50&amp;animation=twinkling"
-  width="100%"
-  alt="Sanidhya Patidar"
-/>
-
-<br/>
 
 <!-- ═══════════════ CENTERED SKILL ANIMATION ═══════════════ -->
 
