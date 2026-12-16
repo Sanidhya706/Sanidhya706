@@ -20,8 +20,8 @@
 <img src="./profile-banner.svg" width="100%" alt="Sanidhya Patidar Animated Binary Portrait and About Me" />
 
 <br/><br/>
-
 <!-- ═══════════════ PROFILE BADGES ═══════════════ -->
+
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Developer-166534?style=flat-square&amp;logo=python&amp;logoColor=white" />
   <img src="https://img.shields.io/badge/Data-Driven%20Thinker-047857?style=flat-square" />
